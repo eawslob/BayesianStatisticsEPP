@@ -11,8 +11,8 @@ Exercises for the two-day workshop on Bayesian statistics for the EPP Postgradua
 3. Open the practical for the day in your browser and copy the code into
    your own R script as you go. The code loads the data from `../data/`.
 
-Make sure you have completed the installation instructions sent before the
-workshop (R, RStudio, brms and a working C++ toolchain).
+Before the workshop, work through `installation/installation_instructions.html`
+(R, RStudio, brms and a working C++ toolchain, plus a short test).
 
 ## Contents
 
