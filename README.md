@@ -24,6 +24,7 @@ workshop (R, RStudio, brms and a working C++ toolchain).
 | `exercises/day2_practical_solution.html` | Day 2 practical with solutions |
 | `data/pw_participants.csv` | One row per participant (N = 160) |
 | `data/pw_trials.csv` | One row per participant per trial (160 × 44) |
+| `installation/installation_instructions.html` | Set-up instructions and a short test (do this before the workshop) |
 
 ## Data
 The files in `data/` are cleaned versions of the open data from:
