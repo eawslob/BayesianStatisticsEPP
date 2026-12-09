@@ -5,7 +5,7 @@ Exercises for the two-day workshop on Bayesian statistics for the EPP Postgradua
 
 1. Click **Code > Download ZIP** on this page and unzip the file.
    Keep the folder structure as it is: `data/` must stay next to `exercises/`.
-2. Open R or RStudio and set the working directory to the `exercises/` folder,
+2. Open RStudio and set the working directory to the `exercises/` folder,
    for example with `setwd("path/to/BayesianStatisticsEPP-main/exercises")`,
    or in RStudio via *Session > Set Working Directory > Choose Directory*.
 3. Open the practical for the day in your browser and copy the code into
