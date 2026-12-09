@@ -1,8 +1,29 @@
 # BayesianStatisticsEPP
-Exercises for the two day workshop on Bayesian statistics for the EPP workshop.
-download the repo (Code > Download ZIP), unzip it, and open R with exercises/ as the working directory.
+Exercises for the two-day workshop on Bayesian statistics for the EPP Postgraduate School.
 
-We use the data from Pittig & Wong (2021), see https://osf.io/7en2h/ .
+## Getting started
+
+1. Click **Code > Download ZIP** on this page and unzip the file.
+   Keep the folder structure as it is: `data/` must stay next to `exercises/`.
+2. Open R or RStudio and set the working directory to the `exercises/` folder,
+   for example with `setwd("path/to/BayesianStatisticsEPP-main/exercises")`,
+   or in RStudio via *Session > Set Working Directory > Choose Directory*.
+3. Open the practical for the day in your browser and copy the code into
+   your own R script as you go. The code loads the data from `../data/`.
+
+Make sure you have completed the installation instructions sent before the
+workshop (R, RStudio, brms and a working C++ toolchain).
+
+## Contents
+
+| File | Use |
+|---|---|
+| `exercises/day1_practical_student.html` | Day 1 practical: Bayesian foundations and familiar analyses |
+| `exercises/day1_practical_solution.html` | Day 1 practical with solutions |
+| `exercises/day2_practical_student.html` | Day 2 practical: moderation, multilevel models, your own data and reporting |
+| `exercises/day2_practical_solution.html` | Day 2 practical with solutions |
+| `data/pw_participants.csv` | One row per participant (N = 160) |
+| `data/pw_trials.csv` | One row per participant per trial (160 × 44) |
 
 ## Data
 The files in `data/` are cleaned versions of the open data from:
